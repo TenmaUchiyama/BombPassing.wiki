@@ -35,7 +35,7 @@ I created the folders for each of you in Assets>Development>[your-folder]. Pleas
 
 # 3. Push Your Branch
 
-After you complete your work, please push your project to github. Please make sure develop branch is NOT selected.
+After you complete your work, please push your project to github. Please make sure develop branch is <b style="color:red">NOT</b> selected.
 
 ![pull-request-button](images/push_branch.jpg)
 
@@ -46,7 +46,7 @@ After you push your own branch. "Create a Pull Request" button may show up on Gi
 ![pull-request](images/pull_request_button.jpg)
 
 When you click the button, the pull request window shows up.
-\*CAUTION: MY FAULT, EXAMPLE WINDOW SELECTs THE PROJECT BUT PLEASE DON'T.
+<b style="color:red;">\*CAUTION: MY FAULT, EXAMPLE WINDOW SELECTS THE PROJECT BUT PLEASE DON'T</b>.
 
 1. Firstly, please fill in the right had sides. Select a someone who manages the project as review, select yourself as assignees, and same Label as issue, in this case, enhancement.
 
