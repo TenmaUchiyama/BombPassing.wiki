@@ -9,7 +9,7 @@ You can check all the issues on issue tab.
 
 Once you click the issue, you can go to the issue page. Please check if you are actually an assignee of the issue on the left side of the window. Also, check the issue detail to see what is the main task and don't forget to memorize the issue number, in this case #1.
 
-![issue-detail](images/issuePage.jpg)
+![issue-detail](images/issue_detail.jpg)
 
 # 2. Create Your Working Branch
 
