@@ -1,4 +1,4 @@
-This page introduces the steps to commense your task according to your issue.
+This page introduces the steps to commence your task according to your issue.
 
 # 1.Check your issue and the issue number
 
